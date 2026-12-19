@@ -13,22 +13,22 @@
 
 | # | 質問 | 判定（○・△・×） | 一言メモ |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
+| 1 | Lora について説明してください| ×| 検索を1回しかせず、LoRAと正確な用語にかえて再検索していない |
+| 2 | RAGを使う上で、データの与え方にはどのような方法がありますか？| ○ | ベクトル検索などを言えているが、詳細な説明は資料に基づいていない？ |
+| 3 | githubのfork元の変更を反映して作業を開始するにはどうすればいいですか | ○ | upstreamやmergeというクエリで資料にたどり着けていた |
 
-- 原因がありそうなところ（一言）：
-- 失敗の分類と件数：
+- 原因がありそうなところ（一言）：システムプロンプトでクエリの結果有力なものが出なかったとき再検索する指示がない
+- 失敗の分類と件数：クエリに失敗したとき再検索をしない-1
 
 ## 変更と前後の比較
 
 <!-- 実装・発展で書きます。基礎でも、演習の STEP 3 を行ったときは書いてかまいません。 -->
 
-- 変えた 1 か所：
-- 比べた質問：
-- 変更前の回答（要点）とトレースの `prompt=`：
-- 変更後の回答（要点）とトレースの `prompt=`：
-- 違い（変わらなかった場合も、そのまま書く）：
+- 変えた 1 か所："If only partial or indirect evidence exists in the materials, hedge your answer "の次の行"and separate the material-grounded part from the general-knowledge supplement.\n" の\nの直前に"Even when the materials support most of the answer, label any step, command, or recommendation that does not appear in the retrieved materials as a general-knowledge supplement."を加えた
+- 比べた質問：githubのfork元の変更を反映して作業を開始するにはどうすればいいですか
+- 変更前の回答（要点）とトレースの `prompt=`：e8bc154203bc
+- 変更後の回答（要点）とトレースの `prompt=`：657aa0594389
+- 違い（変わらなかった場合も、そのまま書く）：音声記録から答えをだし、具体的なコマンド説明がなくなった。
 
 ## 宿題
 
